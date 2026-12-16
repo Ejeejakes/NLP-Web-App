@@ -75,7 +75,6 @@ def main():
     </div>
     """
     st.markdown(subheader_template,unsafe_allow_html = True)
-    st.sidebar.image("NLP.jfif",width='stretch')
 
     activity = ["Text Analysis", "Translation", "Sentiment Analysis", "About"]
     choice = st.sidebar.selectbox("Menu", activity)
